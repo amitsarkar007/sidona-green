@@ -16,7 +16,7 @@ const Index = () => {
   usePageMeta("Home", site.description, "/");
   return (
     <Layout>
-      <section className="border-b border-[var(--sg-line)]">
+      <section className="sg-hero border-b border-[var(--sg-line)]">
         <div className="sg-wrap grid items-center gap-12 pb-20 pt-14 md:py-20 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <p className="sg-eyebrow mb-5">ESG and climate finance consultancy</p>

@@ -153,3 +153,4 @@ html { scroll-behavior: smooth; }
 :focus-visible { outline: 3px solid var(--sg-orange); outline-offset: 2px; }
 @media (max-width: 760px) { .sg-section { padding: 3.2rem 0; } .sg-photo { box-shadow: 6px 6px 0 var(--sg-orange); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sg-btn { transition: none; } }
+@media (max-width: 760px) { .sg-hero .sg-wrap { padding-bottom: 4rem; } }
