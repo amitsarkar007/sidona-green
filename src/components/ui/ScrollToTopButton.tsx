@@ -21,7 +21,7 @@ const ScrollToTopButton: React.FC = () => {
     <button
       onClick={scrollToTop}
       aria-label="Scroll to top"
-      className="fixed bottom-4 right-4 z-50 bg-white text-black p-3 rounded-full shadow-md hover:shadow-2xl transition-transform transform hover:scale-105"
+      className="fixed bottom-4 right-4 z-50 rounded-full border-2 border-[var(--sg-ink)] bg-[var(--sg-orange)] p-3 text-[var(--sg-ink)] hover:scale-105 transition-transform"
     >
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-6 h-6">
         <path strokeLinecap="round" strokeLinejoin="round" d="M5 15l7-7 7 7" />

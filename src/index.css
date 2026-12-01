@@ -99,5 +99,57 @@
 
   body {
     @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
   }
 }
+/* ---------- Sidona Green editorial theme ---------- */
+:root {
+  --sg-cream: #fbf6ee;
+  --sg-paper: #fffdf8;
+  --sg-ink: #1b2433;
+  --sg-muted: #4b5565;
+  --sg-line: #e6dccb;
+  --sg-orange: #ea580c;
+  --sg-orange-deep: #c2410c;
+  --sg-green: #309018;
+  --sg-green-deep: #2a6a1a;
+  --sg-brown: #783000;
+}
+body { background: var(--sg-cream); color: var(--sg-ink); }
+html { scroll-behavior: smooth; }
+.sg-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
+.sg-display { font-family: 'Playfair Display', Georgia, serif; letter-spacing: -0.01em; line-height: 1.08; font-weight: 700; }
+.sg-eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--sg-green-deep); }
+.sg-mark { background: linear-gradient(transparent 58%, rgba(234, 88, 12, .32) 58%); padding: 0 .1em; }
+.sg-lead { font-size: 1.15rem; line-height: 1.7; color: var(--sg-muted); }
+.sg-section { padding: 5rem 0; }
+.sg-section.tight { padding: 3.5rem 0; }
+.sg-section.alt { background: var(--sg-paper); border-top: 1px solid var(--sg-line); border-bottom: 1px solid var(--sg-line); }
+.sg-h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+.sg-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .8rem 1.4rem; border-radius: 999px; font-weight: 700; font-size: .98rem; border: 2px solid var(--sg-ink); background: var(--sg-orange-deep); color: #fff; transition: transform .15s, box-shadow .15s; text-decoration: none; }
+.sg-btn:hover { transform: translate(-2px, -2px); box-shadow: 3px 3px 0 var(--sg-ink); }
+.sg-btn.ghost { background: transparent; color: var(--sg-ink); }
+.sg-btn.small { padding: .5rem 1rem; font-size: .88rem; }
+.sg-card { background: var(--sg-paper); border: 2px solid var(--sg-ink); border-radius: 18px; padding: 1.6rem; box-shadow: 5px 5px 0 var(--sg-orange); }
+.sg-card.plain { box-shadow: none; border: 1px solid var(--sg-line); }
+.sg-num { font-family: 'Playfair Display', Georgia, serif; font-size: 2.4rem; font-weight: 700; color: var(--sg-orange-deep); line-height: 1; }
+.sg-link { color: var(--sg-orange-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.sg-link:hover { color: var(--sg-brown); }
+.sg-nav a { position: relative; padding: .35rem 0; font-weight: 600; color: var(--sg-ink); text-decoration: none; }
+.sg-nav a[aria-current="page"]::after, .sg-nav a:hover::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 3px; background: var(--sg-orange); border-radius: 2px; }
+.sg-photo { border: 2px solid var(--sg-ink); border-radius: 22px; box-shadow: 10px 10px 0 var(--sg-orange); overflow: hidden; background: #ddd; }
+.sg-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sg-prose p { margin: 0 0 1.1rem; line-height: 1.75; color: var(--sg-muted); font-size: 1.05rem; }
+.sg-prose ul { margin: 0 0 1.2rem; padding: 0; list-style: none; }
+.sg-prose li { position: relative; padding-left: 1.5rem; margin-bottom: .55rem; line-height: 1.6; color: var(--sg-ink); }
+.sg-prose li::before { content: ''; position: absolute; left: 0; top: .6em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--sg-green); }
+.sg-stat { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; color: #fff; line-height: 1; }
+.sg-field label { display: block; font-weight: 600; margin-bottom: .35rem; font-size: .92rem; }
+.sg-field input, .sg-field textarea { width: 100%; border: 2px solid var(--sg-line); background: #fff; border-radius: 12px; padding: .7rem .9rem; font-size: 1rem; font-family: inherit; }
+.sg-field input:focus, .sg-field textarea:focus { outline: none; border-color: var(--sg-ink); box-shadow: 3px 3px 0 var(--sg-orange); }
+.sg-skip { position: absolute; left: -999px; top: 0; background: #fff; padding: .6rem 1rem; z-index: 100; }
+.sg-skip:focus { left: 8px; top: 8px; }
+.sg-map .leaflet-container { border-radius: 18px; }
+:focus-visible { outline: 3px solid var(--sg-orange); outline-offset: 2px; }
+@media (max-width: 760px) { .sg-section { padding: 3.2rem 0; } .sg-photo { box-shadow: 6px 6px 0 var(--sg-orange); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sg-btn { transition: none; } }

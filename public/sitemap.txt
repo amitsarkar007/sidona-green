@@ -1,5 +1,8 @@
 https://sidonaconsulting.co.uk/
 https://sidonaconsulting.co.uk/about
 https://sidonaconsulting.co.uk/services
+https://sidonaconsulting.co.uk/media
 https://sidonaconsulting.co.uk/contact
-https://sidonaconsulting.co.uk/media 
+https://sidonaconsulting.co.uk/llms.txt
+https://sidonaconsulting.co.uk/robots.txt
+https://sidonaconsulting.co.uk/sitemap.txt
