@@ -1,14 +1,14 @@
 import { Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
-import { nav, site } from "@/lib/site";
+import { nav, site } from "@/content/site";
 
 const Footer = () => (
-  <footer className="bg-[#17202e] text-white">
+  <footer className="bg-[var(--sg-footer)] text-white">
     <div className="sg-wrap grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1.2fr]">
       <div>
-        <img src="/images/logo.png" alt="Sidona Green Consulting" className="mb-5 h-12 w-auto rounded bg-[var(--sg-cream)] p-1.5" width={222} height={48} />
+        <img src="/images/logo.png" alt="Sidona Green Consulting" className="mb-5 h-12 w-auto rounded bg-white p-1.5" width={222} height={48} />
         <p className="max-w-sm text-[0.98rem] leading-relaxed text-gray-300">
-          We are a niche consulting advisory company providing advisory services to help your company to be sustainable.
+          {site.strapline}
         </p>
         <div className="mt-5 flex gap-3">
           <a href={site.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="rounded-full border border-gray-500 p-2.5 text-gray-200 hover:border-white hover:text-white">
@@ -23,28 +23,30 @@ const Footer = () => (
       </div>
 
       <div>
-        <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.14em] text-[#f6a16b]">Quick links</h3>
+        <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.14em] text-[var(--sg-footer-accent)]">Quick links</h3>
         <ul className="space-y-2.5 text-gray-200">
           {nav.map((n) => (
-            <li key={n.href}><Link to={n.href} className="hover:text-white hover:underline">{n.name}</Link></li>
+            <li key={n.path}><Link to={n.path} className="hover:text-white hover:underline">{n.nav}</Link></li>
           ))}
+          <li><Link to="/privacy" className="hover:text-white hover:underline">Privacy</Link></li>
+          <li><Link to="/sitemap" className="hover:text-white hover:underline">Sitemap</Link></li>
         </ul>
       </div>
 
       <div>
-        <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.14em] text-[#f6a16b]">Contact</h3>
+        <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.14em] text-[var(--sg-footer-accent)]">Contact</h3>
         <ul className="space-y-3 text-gray-200">
-          <li className="flex gap-3"><MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#f6a16b]" /> {site.address}</li>
-          <li className="flex gap-3"><Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#f6a16b]" /> <a href={`mailto:${site.email}`} className="hover:underline">{site.email}</a></li>
-          <li className="flex gap-3"><Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#f6a16b]" /> <a href={site.phoneHref} className="hover:underline">{site.phone}</a></li>
+          <li className="flex gap-3"><MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[var(--sg-footer-accent)]" /> {site.addressLine}</li>
+          <li className="flex gap-3"><Mail className="mt-0.5 h-5 w-5 shrink-0 text-[var(--sg-footer-accent)]" /> <a href={`mailto:${site.email}`} className="hover:underline">{site.email}</a></li>
+          <li className="flex gap-3"><Phone className="mt-0.5 h-5 w-5 shrink-0 text-[var(--sg-footer-accent)]" /> <a href={site.phoneHref} className="hover:underline">{site.phone}</a></li>
         </ul>
       </div>
     </div>
 
-    <div className="border-t border-gray-700 bg-[#0f1621] py-5 text-center text-sm text-gray-300">
+    <div className="border-t border-gray-700 bg-[var(--sg-footer-deep)] py-5 text-center text-sm text-gray-300">
       <div className="sg-wrap">
         <p>
-          &copy; Sidona Green 2026 | All Rights Reserved | Company number{" "}
+          &copy; Sidona Green {new Date(site.buildDate).getFullYear()} | All Rights Reserved | Company number{" "}
           <a href={site.companyUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">{site.companyNumber}</a>
         </p>
         <p className="mt-1">

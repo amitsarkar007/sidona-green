@@ -95,7 +95,7 @@ export const services: Service[] = [
     closing: "Tailored to your industry and challenges, our workshops turn ESG from a checklist into a lived capability.",
     image: "/images/training.jpg",
     imageAlt: "Climate and ESG training workshop",
-    experience: "Workshops delivered include a workshop on sustainability and climate-related financial disclosures, reported by The Financial Express (Bangladesh) in January 2025.",
+    experience: "Related videos and press coverage are on the Media page.",
   },
   {
     slug: "impact-measurement",
@@ -111,7 +111,7 @@ export const services: Service[] = [
     closing: "Whether it's carbon reduction, community upliftment, or governance reform, we turn your data into meaningful insights, bringing confidence and credibility to your impact story.",
     image: "/images/impact.jpeg",
     imageAlt: "Impact Measurement",
-    experience: "A webinar on measuring financed emissions, \"Measuring Emissions: The Caspian Debt Experience\", is on the Insights page.",
+    experience: "A related webinar, \"Measuring Emissions: The Caspian Debt Experience\", is on the Media page.",
   },
   {
     slug: "proposal-development",
