@@ -207,7 +207,7 @@ const About = () => {
             ];
 
       locations.forEach(function (location) {
-        window.L.marker([location.lat, location.lng]).addTo(map.current!).bindPopup(location.name);
+        window.L.circleMarker([location.lat, location.lng], { radius: 7, color: "#1b2433", weight: 2, fillColor: "#ea580c", fillOpacity: 0.95 }).addTo(map.current!).bindPopup(location.name);
       });
     }
 
