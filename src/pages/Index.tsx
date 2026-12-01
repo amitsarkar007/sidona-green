@@ -38,7 +38,7 @@ const Index = () => {
       </section>
 
       <section className="bg-[#17202e] text-white">
-        <div className="sg-wrap grid gap-8 py-12 md:grid-cols-3">
+        <div className="sg-wrap sg-statwrap grid gap-8 py-12 md:grid-cols-3">
           {stats.map((s) => (
             <div key={s.n}>
               <p className="sg-stat">{s.n}</p>
