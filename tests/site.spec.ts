@@ -244,3 +244,33 @@ test.describe("accessibility (automated axe checks; not a substitute for manual 
     expect(outline).not.toBe("none");
   });
 });
+
+test.describe("mobile menu contrast (regression: dark-mode menu was unreadable on a phone)", () => {
+  const lum = (c: string) => {
+    const [r, g, b] = c.match(/\d+(\.\d+)?/g)!.slice(0, 3).map(Number).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  const ratio = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+  for (const scheme of ["dark", "light"] as const) {
+    test(`open menu on a phone, ${scheme}: solid background, links and close button readable`, async ({ browser }) => {
+      const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: scheme, isMobile: true, hasTouch: true });
+      const page = await ctx.newPage();
+      await page.goto("/");
+      await page.getByRole("button", { name: "Open menu" }).click();
+      const info = await page.evaluate(() => {
+        const nav = document.querySelector(".sg-mobile-nav")!;
+        const bg = getComputedStyle(nav).backgroundColor;
+        const links = [...nav.querySelectorAll("a.sg-mobile-link")].map((a) => getComputedStyle(a).color);
+        const btn = document.querySelector(".sg-menu-btn")!;
+        return { bg, links, btnColor: getComputedStyle(btn).color, btnBg: getComputedStyle(btn).backgroundColor };
+      });
+      expect(info.bg).not.toMatch(/rgba\(.*, 0\)|transparent/);
+      expect(info.links.length).toBe(5);
+      for (const c of info.links) expect(ratio(c, info.bg)).toBeGreaterThanOrEqual(4.5);
+      expect(ratio(info.btnColor, info.btnBg)).toBeGreaterThanOrEqual(4.5);
+      const r = await new AxeBuilder({ page }).exclude("iframe").withTags(["wcag2a", "wcag2aa", "wcag22aa"]).analyze();
+      expect(r.violations.map((v) => v.id)).toEqual([]);
+      await ctx.close();
+    });
+  }
+});

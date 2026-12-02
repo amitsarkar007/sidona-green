@@ -197,9 +197,19 @@ html.dark .sg-field .sg-err { color: #ff9b91; }
 .sg-map .engaged { fill: color-mix(in srgb, var(--sg-green) 55%, var(--sg-land)); stroke: var(--sg-cream); stroke-width: .4; }
 .sg-map .dot { fill: var(--sg-dot); stroke: var(--sg-dot-ring); stroke-width: 1; }
 .sg-theme { display: inline-flex; border: 1px solid var(--sg-line); border-radius: 6px; overflow: hidden; }
-.sg-theme button { min-height: 36px; min-width: 40px; padding: 0 .55rem; display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--sg-muted); border: 0; cursor: pointer; }
+.sg-theme button { min-height: 40px; min-width: 44px; padding: 0 .55rem; display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--sg-ink); border: 0; cursor: pointer; }
 .sg-theme button[aria-pressed="true"] { background: var(--sg-ink); color: var(--sg-cream); }
 :focus-visible { outline: 3px solid var(--sg-orange); outline-offset: 2px; }
 @media (max-width: 760px) { .sg-section { padding: 3.5rem 0; } .sg-hero .sg-wrap { padding-bottom: 3.5rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
 .sg-nav a.sg-btn { color: var(--sg-btn-fg); font-weight: 600; }
+
+/* Header and mobile menu: solid backgrounds and explicit colours so text is readable in both themes. */
+.sg-header { position: sticky; top: 0; z-index: 50; background-color: var(--sg-cream); color: var(--sg-ink); border-bottom: 1px solid var(--sg-line); }
+.sg-menu-btn { background-color: var(--sg-paper); color: var(--sg-ink); border: 1px solid var(--sg-muted); }
+.sg-mobile-nav { position: absolute; left: 0; right: 0; top: 100%; display: flex; flex-direction: column; gap: .25rem; padding: .75rem 1.25rem 1.25rem; background-color: var(--sg-cream); border-bottom: 1px solid var(--sg-line); box-shadow: 0 12px 24px rgba(0,0,0,.25); max-height: calc(100vh - 5rem); overflow-y: auto; }
+.sg-mobile-nav a.sg-mobile-link { display: block; padding: .75rem 0; font-size: 1.15rem; color: var(--sg-ink); border-bottom: 1px solid var(--sg-line); }
+.sg-mobile-nav a.sg-mobile-link[aria-current="page"] { color: var(--sg-orange-deep); }
+.sg-mobile-nav a.sg-mobile-link::after { display: none; }
+.sg-theme button { color: var(--sg-ink); }
+.sg-theme button[aria-pressed="true"] { background: var(--sg-ink); color: var(--sg-cream); }

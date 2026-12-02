@@ -18,7 +18,7 @@ const Header = () => {
   const links = nav.filter((n) => n.path !== "/contact");
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[var(--sg-line)] bg-[var(--sg-cream)]/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-[var(--sg-line)] sg-header">
       <a href="#main" className="sg-skip">Skip to main content</a>
       <div className="sg-wrap flex h-20 items-center justify-between gap-4">
         <Link to="/" aria-label="Sidona Green home" className="shrink-0 rounded bg-white px-1.5 py-1">
@@ -35,7 +35,7 @@ const Header = () => {
 
         <button
           onClick={() => setOpen(!open)}
-          className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[var(--sg-line)] lg:hidden"
+          className="sg-menu-btn inline-flex h-11 w-11 items-center justify-center rounded-md lg:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-nav"
@@ -45,9 +45,9 @@ const Header = () => {
       </div>
 
       {open && (
-        <nav id="mobile-nav" className="sg-nav sg-wrap flex flex-col gap-1 border-t border-[var(--sg-line)] pb-5 pt-3 lg:hidden" aria-label="Mobile">
+        <nav id="mobile-nav" className="sg-nav sg-mobile-nav lg:hidden" aria-label="Mobile">
           {links.map((n) => (
-            <Link key={n.path} to={n.path} aria-current={current(n.path) ? "page" : undefined} className="py-2.5 text-lg" style={{ display: "block" }}>
+            <Link key={n.path} to={n.path} aria-current={current(n.path) ? "page" : undefined} className="sg-mobile-link">
               {n.nav}
             </Link>
           ))}
