@@ -1,71 +1,62 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { nav, site } from "@/content/site";
+import ThemeToggle from "./ThemeToggle";
 
 const Header = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const navigationItems = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/about" }, 
-    { name: "Services", href: "/services" },
-    { name: "Media", href: "/media" },
-    { name: "Contact", href: "/contact" }
-  ];
+  const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  const current = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) return;
+    const k = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", k);
+    return () => window.removeEventListener("keydown", k);
+  }, [open]);
+  const links = nav.filter((n) => n.path !== "/contact");
 
   return (
-    <header className="bg-white shadow-sm relative z-50">
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <div className="flex items-center">
-            <Link to="/">
-              <img 
-                src="/images/logo.png" 
-                alt="Sidona Green Logo" 
-                className="h-16 w-auto cursor-pointer"
-              />
-            </Link>
-          </div>
+    <header className="sticky top-0 z-50 border-b border-[var(--sg-line)] sg-header">
+      <a href="#main" className="sg-skip">Skip to main content</a>
+      <div className="sg-wrap flex h-20 items-center justify-between gap-4">
+        <Link to="/" aria-label="Sidona Green home" className="shrink-0 rounded bg-white px-1.5 py-1">
+          <img src={site.logo} alt="Sidona Green Consulting" className="h-11 w-auto" width={222} height={48} />
+        </Link>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-8">
-            {navigationItems.map((item, index) => (
-              <Link
-                key={index}
-                to={item.href}
-                className="text-lg font-medium text-gray-700 hover:text-orange-600 transition-colors normal-case"
-              >
-                {item.name}
-              </Link>
-            ))}
-          </nav>
+        <nav className="sg-nav hidden items-center gap-6 xl:gap-8 lg:flex" aria-label="Main">
+          {links.map((n) => (
+            <Link key={n.path} to={n.path} aria-current={current(n.path) ? "page" : undefined}>{n.nav}</Link>
+          ))}
+          <ThemeToggle />
+          <Link to="/contact" className="sg-btn small">Get in touch</Link>
+        </nav>
 
-          {/* Mobile menu button */}
-          <button
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden p-2"
-          >
-            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
-        </div>
-
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <nav className="lg:hidden py-4 border-t">
-            {navigationItems.map((item, index) => (
-              <Link
-                key={index}
-                to={item.href}
-                className="block py-2 text-lg font-medium text-gray-700 hover:text-orange-600 transition-colors normal-case"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {item.name}
-              </Link>
-            ))}
-          </nav>
-        )}
+        <button
+          onClick={() => setOpen(!open)}
+          className="sg-menu-btn inline-flex h-11 w-11 items-center justify-center rounded-md lg:hidden"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          aria-controls="mobile-nav"
+        >
+          {open ? <X size={22} /> : <Menu size={22} />}
+        </button>
       </div>
+
+      {open && (
+        <nav id="mobile-nav" className="sg-nav sg-mobile-nav lg:hidden" aria-label="Mobile">
+          {links.map((n) => (
+            <Link key={n.path} to={n.path} aria-current={current(n.path) ? "page" : undefined} className="sg-mobile-link">
+              {n.nav}
+            </Link>
+          ))}
+          <div className="mt-3 flex items-center justify-between gap-4">
+            <Link to="/contact" className="sg-btn">Get in touch</Link>
+            <ThemeToggle />
+          </div>
+        </nav>
+      )}
     </header>
   );
 };
