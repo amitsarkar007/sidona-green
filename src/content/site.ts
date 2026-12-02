@@ -30,7 +30,7 @@ export const site = {
 export const founder = {
   name: "Kongkona Sarma",
   jobTitle: "Founder",
-  image: "/images/profile.png",
+  image: "/images/profile.webp",
   imageAlt: "Kongkona Sarma, founder of Sidona Green",
   bio: [
     "Sidona Green was founded by Kongkona Sarma, a seasoned expert with over 20 years of experience in the financial services industry and strategy consulting. It brings a global perspective grounded in practical, on-the-ground implementation.",
@@ -76,7 +76,7 @@ export const services: Service[] = [
       "Supporting your Net Zero journey, including carbon accounting, reduction roadmaps, and transition planning",
     ],
     closing: "Whether you're at the beginning of your sustainability journey or looking to elevate your impact, we bring expertise, insight, and care to every step.",
-    image: "/images/esg.jpg",
+    image: "/images/esg.webp",
     imageAlt: "ESG Consultancy",
   },
   {
@@ -93,7 +93,7 @@ export const services: Service[] = [
       "Impact Measurement & Reporting",
     ],
     closing: "Tailored to your industry and challenges, our workshops turn ESG from a checklist into a lived capability.",
-    image: "/images/training.jpg",
+    image: "/images/training.webp",
     imageAlt: "Climate and ESG training workshop",
     experience: "Related videos and press coverage are on the Media page.",
   },
@@ -109,7 +109,7 @@ export const services: Service[] = [
       "Design tailored frameworks, metrics, and tools for clarity and accountability",
     ],
     closing: "Whether it's carbon reduction, community upliftment, or governance reform, we turn your data into meaningful insights, bringing confidence and credibility to your impact story.",
-    image: "/images/impact.jpeg",
+    image: "/images/impact.webp",
     imageAlt: "Impact Measurement",
     experience: "A related webinar, \"Measuring Emissions: The Caspian Debt Experience\", is on the Media page.",
   },
@@ -125,7 +125,7 @@ export const services: Service[] = [
       "Navigated key donor frameworks such as the UK's EACDS",
     ],
     closing: "We understand what it takes to win: sharp strategy, compelling narratives, and seamless collaboration.",
-    image: "/images/proposals.jpg",
+    image: "/images/proposals.webp",
     imageAlt: "Team working on proposals",
   },
   {
@@ -136,7 +136,7 @@ export const services: Service[] = [
     scopeHeading: "What this covers",
     scope: ["Sustainable and ethical tourism programme design", "Community-led tourism"],
     closing: "To see our tourism initiative in practice, visit Gypsy Feet Travels.",
-    image: "/images/tourism.jpg",
+    image: "/images/tourism.webp",
     imageAlt: "Travel map, camera and backpack",
     link: { label: "Gypsy Feet Travels", url: "https://gypsyfeettravels.wordpress.com/" },
   },

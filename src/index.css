@@ -99,7 +99,7 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Inter Variable', 'Inter', system-ui, sans-serif;
   }
 }
 /* ---------- Sidona Green design tokens and editorial theme ----------
@@ -153,10 +153,10 @@ html.dark {
   --sg-dot: #fb923c;
   --sg-dot-ring: #f2ede3;
 }
-body { background: var(--sg-cream); color: var(--sg-ink); font-family: 'Inter', system-ui, sans-serif; }
+body { background: var(--sg-cream); color: var(--sg-ink); font-family: 'Inter Variable', 'Inter', system-ui, sans-serif; }
 html { scroll-behavior: smooth; }
 .sg-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
-.sg-display { font-family: 'Playfair Display', Georgia, serif; letter-spacing: -0.01em; line-height: 1.1; font-weight: 700; }
+.sg-display { font-family: 'Playfair Display Variable', 'Playfair Display', Georgia, serif; letter-spacing: -0.01em; line-height: 1.1; font-weight: 700; }
 .sg-eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--sg-green-deep); }
 .sg-mark { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--sg-orange) 30%, transparent) 62%); padding: 0 .1em; }
 .sg-lead { font-size: 1.15rem; line-height: 1.7; color: var(--sg-muted); }
@@ -169,7 +169,7 @@ html { scroll-behavior: smooth; }
 .sg-btn.small { min-height: 40px; padding: .45rem 1rem; font-size: .9rem; }
 .sg-btn:disabled { opacity: .6; cursor: wait; }
 .sg-card { background: var(--sg-paper); border: 1px solid var(--sg-line); border-radius: 8px; padding: 1.75rem; }
-.sg-num { font-family: 'Playfair Display', Georgia, serif; font-size: 2.2rem; font-weight: 700; color: var(--sg-orange-deep); line-height: 1; }
+.sg-num { font-family: 'Playfair Display Variable', 'Playfair Display', Georgia, serif; font-size: 2.2rem; font-weight: 700; color: var(--sg-orange-deep); line-height: 1; }
 .sg-link { color: var(--sg-orange-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .sg-link:hover { color: var(--sg-brown); }
 .sg-nav a { position: relative; padding: .35rem 0; font-weight: 500; color: var(--sg-ink); text-decoration: none; }
@@ -181,7 +181,7 @@ html { scroll-behavior: smooth; }
 .sg-prose ul, .sg-list { margin: 0 0 1.2rem; padding: 0; list-style: none; }
 .sg-prose li, .sg-list li { position: relative; padding-left: 1.4rem; margin-bottom: .6rem; line-height: 1.6; color: var(--sg-ink); }
 .sg-prose li::before, .sg-list li::before { content: ''; position: absolute; left: 0; top: .62em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--sg-green); }
-.sg-stat { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 700; color: #fff; line-height: 1; }
+.sg-stat { font-family: 'Playfair Display Variable', 'Playfair Display', Georgia, serif; font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 700; color: #fff; line-height: 1; }
 .sg-field label { display: block; font-weight: 600; margin-bottom: .35rem; font-size: .92rem; }
 .sg-field input, .sg-field textarea { width: 100%; border: 1px solid var(--sg-muted); background: var(--sg-field); color: var(--sg-ink); border-radius: 6px; padding: .7rem .9rem; font-size: 1rem; font-family: inherit; }
 .sg-field input[aria-invalid="true"], .sg-field textarea[aria-invalid="true"] { border-color: #c0392b; border-width: 2px; }

@@ -2,14 +2,14 @@ export const publications = [
         {
           title: "Mobilizing Together: Sustainable Finance Conference 2025",
           url: "https://www.linkedin.com/posts/sri-lanka-sustainable-banking-initiative_sustainablefinance-sustainablefinance-sdgs-activity-7386033037249056768-_InQ/",
-          image: "/images/1760967429542.jpeg",
+          image: "/images/1760967429542.webp",
           description: "Sri Lanka Sustainable Banking Initiative LinkedIn post",
           date: "2025-10-09"
         },
         {
           title: "ICC Biz Live - Indian Chamber of Commerce Live Show",
           url: "https://www.linkedin.com/posts/indianchamber_iccbizlive-indianchamberofcommerce-liveshow-activity-7335993503350431744-qVPp/",
-          image: "/images/1749037146453.jpeg",
+          image: "/images/1749037146453.webp",
           description: "Indian Chamber of Commerce BizLive show coverage",
           date: "2025-06-06"
         },
@@ -23,14 +23,14 @@ export const publications = [
         {
           title: "Practical Results: QACIS 2025 Agreements Implementation, International Standards Were Signed",
           url: "https://orient.tm/en/post/84751/practical-results-qacis-2025-agreements-implementation-international-standards-were-signed",
-          image: "/images/68129dc39794f911762367.jpg",
+          image: "/images/68129dc39794f911762367.webp",
           description: "Coverage of QACIS 2025 agreements and the signing of international standards",
           date: "2025-04-30"
         },
         {
           title: "SIBM Bangalore LinkedIn Post",
           url: "https://www.linkedin.com/posts/sibm-bangalore_lifeatsibmb-sibmbengaluru-mbalife-activity-7298650165920378880-7gJS/",
-          image: "/images/1740131153413.jpeg",
+          image: "/images/1740131153413.webp",
           description: "SIBM Bangalore professional engagement",
           date: "2025-02-22"
         },
@@ -51,7 +51,7 @@ export const publications = [
         {
           title: "Investment Climate Review - St Helena",
           url: "https://www.gov.uk/research-for-development-outputs/investment-climate-review-st-helena",
-          image: "/images/govuk.jpg",
+          image: "/images/govuk.webp",
           description: "Government research on investment climate in St Helena",
           date: "2019-03-06"
         },
@@ -65,14 +65,14 @@ export const publications = [
         {
           title: "Sounds a bit off track",
           url: "https://bangaloremirror.indiatimes.com/opinion/sunday-read/sounds-a-bit-off-track/articleshow/21750795.cms",
-          image: "/images/bangmirror1.jpg",
+          image: "/images/bangmirror1.webp",
           description: "Opinion piece on transportation and urban planning",
           date: "2010-11-07"
         },
         {
           title: "Hidden from plain sight",
           url: "https://www.hindustantimes.com/travel/hidden-from-plain-sight/story-I96Wc6eSBC6vF32PmFUSIP.html",
-          image: "/images/ht.jpg",
+          image: "/images/ht.webp",
           description: "Travel article exploring hidden destinations",
           date: "2009-12-07"
         },

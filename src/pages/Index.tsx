@@ -30,7 +30,7 @@ const Index = () => {
             </div>
           </div>
           <div className="sg-photo aspect-[4/5] lg:aspect-[5/6]">
-            <img src="/images/hero-tree.jpg" alt="Sunlight through the branches of a very large tree" width={900} height={1080} {...{ fetchpriority: "high" }} />
+            <img src="/images/hero-tree.webp" alt="Sunlight through the branches of a very large tree" width={900} height={1080} {...{ fetchpriority: "high" }} />
           </div>
         </div>
       </section>
