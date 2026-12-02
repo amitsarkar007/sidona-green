@@ -10,7 +10,7 @@ const monthYear = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateStri
 
 const Media = () => {
   const p = pages.find((x) => x.path === "/media")!;
-  useSeo({ title: p.title, description: p.description, path: "/media", crumbs });
+  useSeo("/media");
   return (
     <Layout>
       <PageHead eyebrow="Media" crumbs={crumbs} title={<>Insights, research and <span className="sg-mark">media coverage</span></>}>

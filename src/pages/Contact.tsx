@@ -9,7 +9,7 @@ import { pages, site } from "@/content/site";
 const Contact = () => {
   const crumbs = [{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }];
   const pg = pages.find((x) => x.path === "/contact")!;
-  useSeo({ title: pg.title, description: pg.description, path: "/contact", crumbs });
+  useSeo("/contact");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);

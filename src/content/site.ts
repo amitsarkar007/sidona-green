@@ -153,7 +153,7 @@ export type Page = { path: string; title: string; description: string; nav?: str
 export const pages: Page[] = [
   { path: "/", title: "Sidona Green: ESG and climate finance consultancy", description: site.description, nav: "Home", priority: 1 },
   { path: "/services", title: "Services", description: "ESG consultancy, climate and ESG training, impact measurement, proposal development and pipeline strategy, and responsible tourism from Sidona Green.", nav: "Services", priority: 0.9 },
-  ...services.map((s) => ({ path: `/services/${s.slug}`, title: s.title, description: `${s.intro} ${s.short}`.slice(0, 158), priority: 0.8 })),
+  ...services.map((s) => ({ path: `/services/${s.slug}`, title: s.title, description: s.intro.length <= 160 ? s.intro : s.short, priority: 0.8 })),
   { path: "/about", title: "About", description: "Sidona Green helps financial institutions and corporations integrate ESG principles into core strategy. Founded by Kongkona Sarma, with over 20 years of experience in financial services and strategy consulting.", nav: "About", priority: 0.8 },
   { path: "/global-experience", title: "Global Experience", description: "Sidona Green has engaged in 27 countries and territories across Europe, Asia, Africa, North America and South America.", nav: "Global Experience", priority: 0.8 },
   { path: "/media", title: "Media and Insights", description: "Videos, articles and press coverage on sustainable finance, ESG and climate from Sidona Green and its founder.", nav: "Media", priority: 0.6 },

@@ -5,10 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsx scripts/generate.ts && vite build && tsx --tsconfig tsconfig.app.json scripts/prerender.tsx",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "generate": "tsx scripts/generate.ts",
+    "map": "node scripts/build-map.mjs",
+    "test": "playwright test",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

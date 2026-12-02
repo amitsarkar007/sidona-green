@@ -11,7 +11,7 @@ const monthYear = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateStri
 
 const Index = () => {
   const home = pages[0];
-  useSeo({ title: home.title, description: home.description, path: "/", home: true });
+  useSeo("/");
   return (
     <Layout>
       <section className="sg-hero border-b border-[var(--sg-line)]">
@@ -30,7 +30,7 @@ const Index = () => {
             </div>
           </div>
           <div className="sg-photo aspect-[4/5] lg:aspect-[5/6]">
-            <img src="/images/hero-tree.jpg" alt="Sunlight through the branches of a very large tree" width={900} height={1080} fetchPriority="high" />
+            <img src="/images/hero-tree.jpg" alt="Sunlight through the branches of a very large tree" width={900} height={1080} {...{ fetchpriority: "high" }} />
           </div>
         </div>
       </section>

@@ -1,17 +1,45 @@
-# Sidona Green (sidonaconsulting.co.uk)
+# Sidona Green
 
-> Sidona Green is a London-based ESG and climate finance consultancy for financial institutions and corporations, founded by Kongkona Sarma.
+> Sidona Green is an ESG consultancy for financial institutions and corporations: ESG strategy, climate and ESG training, impact measurement, proposal development and responsible tourism. Founded by Kongkona Sarma. Based in London, UK.
+
+Sidona Green is dedicated to helping financial institutions and corporations navigate the evolving landscape of ESG and climate finance. With a deep commitment to sustainability and resilience, our work centers on integrating environmental, social, and governance (ESG) principles into core business and investment strategies.
 
 ## Key pages
 
-- [Home](https://sidonaconsulting.co.uk/): what Sidona Green does and who it works with.
-- [About](https://sidonaconsulting.co.uk/about): the company, the founder and the 27 countries of engagement.
-- [Services](https://sidonaconsulting.co.uk/services): ESG consultancy, climate and ESG training, impact measurement, proposal development and pipeline strategy, responsible tourism.
-- [Media](https://sidonaconsulting.co.uk/media): videos, articles and press coverage.
-- [Contact](https://sidonaconsulting.co.uk/contact): enquiry form and contact details.
+- [Home](https://sidonaconsulting.co.uk/): what Sidona Green does and who it works with
+- [Services](https://sidonaconsulting.co.uk/services): overview of the five services
+- [About](https://sidonaconsulting.co.uk/about): the company and its founder, Kongkona Sarma
+- [Global Experience](https://sidonaconsulting.co.uk/global-experience): 27 countries and territories of engagement, by region
+- [Media](https://sidonaconsulting.co.uk/media): videos and press coverage
+- [Contact](https://sidonaconsulting.co.uk/contact): enquiry form and contact details
 
-## Facts
+## Services
 
-- Clients: banks, impact investors, microfinance institutions, non-banking financial companies and corporations.
-- Company number 14679269 (England and Wales).
-- Website designed by A2JS Technologies (https://a2js.tech).
+- [ESG Consultancy](https://sidonaconsulting.co.uk/services/esg-consultancy): ESG strategy development and implementation, tailored to your industry and goals.
+- [Climate and ESG Trainings](https://sidonaconsulting.co.uk/services/climate-and-esg-trainings): Expert-led, hands-on workshops that embed sustainability thinking across your organisation.
+- [Impact Measurement](https://sidonaconsulting.co.uk/services/impact-measurement): Measuring and reporting the real-world environmental and social outcomes of your work.
+- [Proposal Development & Pipeline Strategy](https://sidonaconsulting.co.uk/services/proposal-development): End-to-end proposal development for major donors and development finance institutions.
+- [Responsible Tourism](https://sidonaconsulting.co.uk/services/responsible-tourism): Sustainable, ethical, community-led tourism programmes.
+
+## Founder
+
+- Kongkona Sarma, Founder: over 20 years of experience in financial services and strategy consulting. [LinkedIn](https://uk.linkedin.com/in/kongkonasarma)
+
+## International experience
+
+- 27 countries and territories: Europe (United Kingdom); Asia (India, Nepal, Bhutan, Sri Lanka, Myanmar, Afghanistan, Armenia, Bangladesh, Qatar, Turkmenistan); Africa (Mali, Nigeria, Uganda, Ethiopia, Kenya, Tanzania, Morocco, Saint Helena, Ascension and Tristan da Cunha, Benin, Ghana, South Africa); North America (Barbados, Trinidad and Tobago, United States, Saint Lucia); South America (Guyana).
+
+## Contact and facts
+
+- Email: kongkona@sidonaconsulting.co.uk
+- Phone: +44 7736 497010
+- Address: 20-22 Wenlock Road, N1 7GU, London, UK
+- Company number 14679269 (England and Wales)
+- Clients: Banks, Impact investors, Microfinance institutions, Non-banking financial companies, Corporations
+- Website designed by [A2JS Technologies](https://a2js.tech)
+
+## Optional
+
+- [Full content in Markdown](https://sidonaconsulting.co.uk/llms-full.txt)
+- [Privacy](https://sidonaconsulting.co.uk/privacy)
+- [Sitemap](https://sidonaconsulting.co.uk/sitemap)

@@ -7,7 +7,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Privacy", path: "/privacy"
 
 const Privacy = () => {
   const p = pages.find((x) => x.path === "/privacy")!;
-  useSeo({ title: p.title, description: p.description, path: "/privacy", crumbs });
+  useSeo("/privacy");
   return (
     <Layout>
       <PageHead eyebrow="Privacy" crumbs={crumbs} title="Privacy notice">How this website handles your information.</PageHead>

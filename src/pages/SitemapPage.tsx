@@ -8,7 +8,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "Sitemap", path: "/sitemap"
 
 const SitemapPage = () => {
   const p = pages.find((x) => x.path === "/sitemap")!;
-  useSeo({ title: p.title, description: p.description, path: "/sitemap", crumbs });
+  useSeo("/sitemap");
   return (
     <Layout>
       <PageHead eyebrow="Sitemap" crumbs={crumbs} title="All pages" />

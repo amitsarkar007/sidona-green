@@ -10,7 +10,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: "About", path: "/about" }];
 
 const About = () => {
   const p = pages.find((x) => x.path === "/about")!;
-  useSeo({ title: p.title, description: p.description, path: "/about", crumbs });
+  useSeo("/about");
   return (
     <Layout>
       <PageHead eyebrow="About" crumbs={crumbs} title={<>Helping finance move to <span className="sg-mark">ESG and climate</span> resilience</>} />

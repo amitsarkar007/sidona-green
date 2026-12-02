@@ -13,7 +13,7 @@ const ServiceDetail = () => {
   const path = `/services/${slug}`;
   const page = pages.find((p) => p.path === path);
   const crumbs = [{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: s?.title ?? "", path }];
-  useSeo({ title: s?.title ?? "", description: page?.description ?? "", path, crumbs, extra: s ? [serviceEntity(slug)] : [], noindex: !s });
+  useSeo(path);
   if (!s) return <NotFound />;
   const others = services.filter((x) => x.slug !== slug);
   return (

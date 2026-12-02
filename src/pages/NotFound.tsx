@@ -4,7 +4,7 @@ import { useSeo } from "@/lib/useSeo";
 import { services } from "@/content/site";
 
 const NotFound = () => {
-  useSeo({ title: "Page not found", description: "This page does not exist on the Sidona Green website.", path: "/404", noindex: true });
+  useSeo("/404");
   return (
     <Layout>
       <section className="sg-section">
