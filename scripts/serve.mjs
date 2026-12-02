@@ -8,6 +8,7 @@ const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
 http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
   if (p === "/index.html") { res.writeHead(301, { Location: "/" }); return res.end(); }
+  if (p !== "/" && !p.endsWith("/") && !path.extname(p) && fs.existsSync(path.join(root, p, "index.html"))) { res.writeHead(301, { Location: p + "/" }); return res.end(); }
   let f = path.join(root, p);
   if (!f.startsWith(root)) { res.writeHead(403); return res.end(); }
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, "index.html");

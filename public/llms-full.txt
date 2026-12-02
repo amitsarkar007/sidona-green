@@ -34,7 +34,7 @@ LinkedIn: https://uk.linkedin.com/in/kongkonasarma
 
 ### ESG Consultancy
 
-URL: https://sidonaconsulting.co.uk/services/esg-consultancy
+URL: https://sidonaconsulting.co.uk/services/esg-consultancy/
 
 We help you conceptualize, coordinate, and implement impactful ESG initiatives tailored to your industry and goals.
 
@@ -49,7 +49,7 @@ Whether you're at the beginning of your sustainability journey or looking to ele
 
 ### Climate and ESG Trainings
 
-URL: https://sidonaconsulting.co.uk/services/climate-and-esg-trainings
+URL: https://sidonaconsulting.co.uk/services/climate-and-esg-trainings/
 
 We empower your teams to drive real change through expert-led, hands-on learning. Our customized training programs are designed to embed sustainability thinking into every part of your organization.
 
@@ -65,7 +65,7 @@ Tailored to your industry and challenges, our workshops turn ESG from a checklis
 
 ### Impact Measurement
 
-URL: https://sidonaconsulting.co.uk/services/impact-measurement
+URL: https://sidonaconsulting.co.uk/services/impact-measurement/
 
 We will help you move beyond good intentions by measuring the real-world outcomes of your sustainability efforts.
 
@@ -79,7 +79,7 @@ Whether it's carbon reduction, community upliftment, or governance reform, we tu
 
 ### Proposal Development & Pipeline Strategy
 
-URL: https://sidonaconsulting.co.uk/services/proposal-development
+URL: https://sidonaconsulting.co.uk/services/proposal-development/
 
 At Sidona, we bring deep experience in leading end-to-end proposal development, from pipeline oversight to technical writing, for major donors and DFIs including FCDO, SDC, BII, FMO and the World Bank.
 
@@ -93,7 +93,7 @@ We understand what it takes to win: sharp strategy, compelling narratives, and s
 
 ### Responsible Tourism
 
-URL: https://sidonaconsulting.co.uk/services/responsible-tourism
+URL: https://sidonaconsulting.co.uk/services/responsible-tourism/
 
 We can support you design sustainable and ethical, community-led tourism programmes.
 
@@ -178,12 +178,12 @@ Gypsy Feet Travels: https://gypsyfeettravels.wordpress.com/
 - Email: kongkona@sidonaconsulting.co.uk
 - Phone: +44 7736 497010
 - Address: 20-22 Wenlock Road, N1 7GU, London, UK
-- Enquiry form: https://sidonaconsulting.co.uk/contact
+- Enquiry form: https://sidonaconsulting.co.uk/contact/
 - LinkedIn: https://uk.linkedin.com/in/kongkonasarma
 - Company number 14679269, England and Wales: https://find-and-update.company-information.service.gov.uk/company/14679269
 
 ## Privacy
 
-Enquiries sent through the contact form are emailed to kongkona@sidonaconsulting.co.uk (via FormSubmit) and used only to reply. The site uses no analytics or advertising cookies. Full notice: https://sidonaconsulting.co.uk/privacy
+Enquiries sent through the contact form are emailed to kongkona@sidonaconsulting.co.uk (via FormSubmit) and used only to reply. The site uses no analytics or advertising cookies. Full notice: https://sidonaconsulting.co.uk/privacy/
 
 Website designed by A2JS Technologies (https://a2js.tech).

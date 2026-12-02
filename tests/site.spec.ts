@@ -20,7 +20,7 @@ test.describe("pages, metadata and structured data", () => {
       expect(desc && desc.length).toBeGreaterThan(40);
       expect(desc!.length).toBeLessThanOrEqual(200);
       const canon = await page.locator('link[rel="canonical"]').getAttribute("href");
-      expect(canon).toBe(p.path === "/" ? "https://sidonaconsulting.co.uk/" : `https://sidonaconsulting.co.uk${p.path}`);
+      expect(canon).toBe(p.path === "/" ? "https://sidonaconsulting.co.uk/" : `https://sidonaconsulting.co.uk${p.path}/`);
       expect(await page.locator('meta[property="og:image"]').getAttribute("content")).toMatch(/^https:\/\/sidonaconsulting\.co\.uk\//);
       const ld = JSON.parse((await page.locator("script#ld-json").textContent())!);
       const types = ld["@graph"].flatMap((n: { "@type": string | string[] }) => [n["@type"]].flat());
@@ -192,7 +192,7 @@ test.describe("map and lists", () => {
 test.describe("generated files", () => {
   test("sitemap.xml lists every page and no redirects or 404", async ({ request }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
-    for (const p of paths) expect(xml).toContain(`<loc>${p === "/" ? "https://sidonaconsulting.co.uk/" : "https://sidonaconsulting.co.uk" + p}</loc>`);
+    for (const p of paths) expect(xml).toContain(`<loc>${p === "/" ? "https://sidonaconsulting.co.uk/" : "https://sidonaconsulting.co.uk" + p + "/"}</loc>`);
     expect(xml).not.toContain("404");
     expect(xml).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
   });

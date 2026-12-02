@@ -6,7 +6,8 @@ export const ids = {
   website: `${site.url}/#website`,
 };
 const abs = (p: string) => (p.startsWith("http") ? p : `${site.url}${p}`);
-export const pageUrl = (path: string) => (path === "/" ? site.url + "/" : `${site.url}${path}`);
+// Netlify serves prerendered pages as /path/ (it redirects /path to /path/), so canonical URLs carry the trailing slash.
+export const pageUrl = (path: string) => (path === "/" ? site.url + "/" : `${site.url}${path}/`);
 
 export function entities() {
   return [
