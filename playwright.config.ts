@@ -9,5 +9,5 @@ export default defineConfig({
     baseURL: "http://localhost:4173",
     launchOptions: process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ["--no-sandbox"] } : {},
   },
-  webServer: { command: "npx vite preview --port 4173 --strictPort", url: "http://localhost:4173", reuseExistingServer: true },
+  webServer: { command: "node scripts/serve.mjs", url: "http://localhost:4173", reuseExistingServer: true },
 });

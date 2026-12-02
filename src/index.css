@@ -202,3 +202,4 @@ html.dark .sg-field .sg-err { color: #ff9b91; }
 :focus-visible { outline: 3px solid var(--sg-orange); outline-offset: 2px; }
 @media (max-width: 760px) { .sg-section { padding: 3.5rem 0; } .sg-hero .sg-wrap { padding-bottom: 3.5rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+.sg-nav a.sg-btn { color: var(--sg-btn-fg); font-weight: 600; }
