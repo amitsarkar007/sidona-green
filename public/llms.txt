@@ -1,0 +1,18 @@
+# Sidona Green
+
+> Sidona Green - Leading ESG consultancy providing sustainable finance and climate solutions. Expert advisory services for financial institutions and corporations on ESG integration, climate risk assessment, and Net-Zero transitions.
+
+## Pages
+
+- [Sidona Green - Sustainable Finance & Climate Solutions | ESG Consultancy](https://sidonaconsulting.co.uk/): Sidona Green - Leading ESG consultancy providing sustainable finance and climate solutions. Expert advisory services for financial institutions and corporations on ESG integration, climate risk assessment, and Net-Zero transitions.
+- [Sidona Green - Sustainable Finance & Climate Solutions | ESG Consultancy](https://sidonaconsulting.co.uk/about)
+- [Sidona Green - Sustainable Finance & Climate Solutions | ESG Consultancy](https://sidonaconsulting.co.uk/contact)
+- [Sidona Green - Sustainable Finance & Climate Solutions | ESG Consultancy](https://sidonaconsulting.co.uk/media)
+- [Sidona Green - Sustainable Finance & Climate Solutions | ESG Consultancy](https://sidonaconsulting.co.uk/services)
+
+## Machine-readable
+
+- [Sitemap](https://sidonaconsulting.co.uk/sitemap.txt)
+- [Robots.txt](https://sidonaconsulting.co.uk/robots.txt)
+- [Markdown for agents](https://sidonaconsulting.co.uk/): Send `Accept: text/markdown` on any page URL listed in the sitemap to get a plain Markdown version of that page instead of HTML. Static copies also live under `/md/` (for example https://sidonaconsulting.co.uk/md/index.md).
+- [LLMs.txt (this file)](https://sidonaconsulting.co.uk/llms.txt)
